@@ -39,7 +39,7 @@ export default function DownloadCvButton() {
   return (
     <div className="flex flex-col items-center sm:items-start gap-2">
       <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground" onClick={handleDownload}>
-        <Link href="/Mohamed_Muksith_Tech_Lead_Resume.pdf" download="Mohamed_Muksith_Tech_Lead_Resume.pdf">
+        <Link href="/Mohammedh_Muksith_ATL_Resume.pdf" download="Mohammedh_Muksith_ATL_Resume.pdf">
           <Download className="mr-2 h-5 w-5" />
           Download CV
         </Link>
