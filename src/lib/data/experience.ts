@@ -26,7 +26,7 @@ export const experience: ExperienceCompany[] = [
       {
         title: 'Associate Technical Lead',
         dateRange: 'Jan 2026 - Present',
-        duration: '9 mos',
+        duration: '1 year',
       },
     ],
   },
@@ -38,7 +38,7 @@ export const experience: ExperienceCompany[] = [
       {
         title: 'Senior Software Engineer',
         dateRange: 'Jan 2026 - Present',
-        duration: '9 mos',
+        duration: '1 year',
       },
     ],
   },
